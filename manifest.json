@@ -1,3 +1,4 @@
+
 {
   "background_color": "#ffffff",
   "dir": "ltr",
@@ -9,5 +10,13 @@
   "start_url": "/Xainouk-Ice-Cream-Sheets/",
   "theme_color": "#ffffff",
   "description": "Xainouk Ice Cream Shop Management App",
-  "id": "xainouk-ice-cream"
+  "id": "xainouk-ice-cream",
+  "icons": [
+    {
+      "src": "./xainouk-ice-cream-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
