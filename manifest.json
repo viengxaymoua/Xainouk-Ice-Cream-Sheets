@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Xainouk Ice Cream",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Xainouk",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "Xainouk Ice Cream Shop Management App",
+  "id": "xainouk-ice-cream"
+}
